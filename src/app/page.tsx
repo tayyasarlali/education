@@ -7,7 +7,7 @@ export default function HomePage() {
       <section>
         <h1 className="mb-4 text-3xl font-bold">Welcome to EduLearn</h1>
         <Image 
-          src="/study.jpg" 
+          src="/img6.jpg" 
           alt="Students studying" 
           width={500} 
           height={300} 
